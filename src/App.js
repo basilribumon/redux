@@ -1,11 +1,13 @@
-function App(){
-  return <h2>Home Page</h2>
-          // <p>This is the home page</p>
-}
+import Header from "./components/Header/header";
+import ProductList from "./components/ProductList/productlist";
 
-function para(){
-  return <p>This is the home page</p>
-
+function App() {
+  return (
+    <>
+      <Header />
+      <ProductList />
+    </>
+  );
 }
 
 export default App;
